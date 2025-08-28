@@ -1,0 +1,13 @@
+To add a favicon to your portfolio, add this line to the <head> section of index.html:
+
+<link rel="icon" type="image/x-icon" href="favicon.ico">
+
+Or for a PNG favicon:
+<link rel="icon" type="image/png" href="favicon.png">
+
+You can create a favicon using online tools like:
+- https://favicon.io/
+- https://www.favicon-generator.org/
+- https://favicomatic.com/
+
+Recommended sizes: 16x16, 32x32, 96x96 pixels
